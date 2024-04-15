@@ -75,8 +75,7 @@ De Cumulative Layout Shift meet beweging van de zichtbare elementen binnen de vi
 De ad blocker heeft op deze site niets geblokkeerd. Er zijn geen ads.
 
 ## JavaScript (volledig)
-Onderzoek wat er gebeurt als JavaScript uit staat, het niet goed doet of wordt geblokkeerd in verband met veiligheids-instellingen. Doet alles het nog? Werk het menu goed? Kun je formulieren nog wel gebuiken?
-Zonder JavaScript worden de images niet geladen, dropdownmenu is traag.
+Zonder JavaScript worden de images niet geladen.
 <img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/914a7139-85ee-44cb-adf3-f7eb4c0a771d" width="250px">
 
 > Met JavaScript
@@ -87,4 +86,8 @@ Zonder JavaScript worden de images niet geladen, dropdownmenu is traag.
 
 <img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/7de6c813-1c7c-4b14-9c31-a89692b3a178" width="250px">
 
-
+De logo blijft ook even groot en het inputveld wordt groter. 
+Deze code is ook te zien:
+```
+{{ option.city }}, {{ option.municipality }} {{ option.zipcode }}
+```
