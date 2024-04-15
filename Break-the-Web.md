@@ -1,4 +1,4 @@
-# Performance Test 
+# Site 1: Twitch
 Het doel van deze opdracht is om erachter komen dat je misschien aannames hebt die niet kloppen, en om je in te laten leven in de eindgebruiker.
 De site die ik heb gekozen is [Twitch](https://www.twitch.tv/), deze heb ik in PageSPeed Insights geplakt en kreeg een aantal bevindingen.
 
