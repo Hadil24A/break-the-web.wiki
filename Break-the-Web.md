@@ -33,7 +33,7 @@ De Cumulative Layout Shift meet beweging van de zichtbare elementen binnen de vi
 ## Diagnostics 
 <img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/c07e5cb9-7226-4910-94c5-6077bdbd1c07" width="300px">
 
-## JavaScript (volledig)
+## JavaScript 
 De site laadt niet.
  
 <img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/43bb6ba5-82c2-48c3-8685-382803e5a47c" width="300px">
@@ -74,8 +74,9 @@ De Cumulative Layout Shift meet beweging van de zichtbare elementen binnen de vi
 ## Content/Ad blockers
 De ad blocker heeft op deze site niets geblokkeerd. Er zijn geen ads.
 
-## JavaScript (volledig)
+## JavaScript 
 Zonder JavaScript worden de images niet geladen.
+
 <img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/914a7139-85ee-44cb-adf3-f7eb4c0a771d" width="300px">
 
 > Met JavaScript
