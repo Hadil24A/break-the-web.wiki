@@ -76,18 +76,24 @@ De ad blocker heeft op deze site niets geblokkeerd. Er zijn geen ads.
 
 ## JavaScript (volledig)
 Zonder JavaScript worden de images niet geladen.
-<img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/914a7139-85ee-44cb-adf3-f7eb4c0a771d" width="250px">
+<img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/914a7139-85ee-44cb-adf3-f7eb4c0a771d" width="300px">
 
 > Met JavaScript
 
-<img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/de75c15c-3f79-4dc0-8d64-4f770fd5e077" width="250px">
+<img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/de75c15c-3f79-4dc0-8d64-4f770fd5e077" width="300px">
 
 > Zonder JavaScript
 
-<img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/7de6c813-1c7c-4b14-9c31-a89692b3a178" width="250px">
+<img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/7de6c813-1c7c-4b14-9c31-a89692b3a178" width="300px">
 
-De logo blijft ook even groot en het inputveld wordt groter. 
-Deze code is ook te zien:
+Het logo blijft even groot. Een kruisje is tien zien op de 'loop' svg bij de zoekbalk. 
+Deze code is ook te zien in plaats van de search suggesties:
 ```
 {{ option.city }}, {{ option.municipality }} {{ option.zipcode }}
 ```
+
+## Afbeeldingen
+
+Als de afbeeldingen worden uitgeschakeld krijg je ook geen alt tekst te zien, behalve in de header en footer.
+
+<img src= "https://github.com/Hadil24A/break-the-web/assets/144008714/b2bf7f7e-a745-4d30-833c-2622c538611f" width="300px">
